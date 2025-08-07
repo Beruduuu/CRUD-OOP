@@ -11,7 +11,7 @@ var_dump($user->getAll());
 // var_dump($user->create("apala", "well well", "awduayuguyaedg"));
 // var_dump($user->update(3, "doremi", "budi", "aiwhduaygudihauoywd"));
 // var_dump($user->delete(3));
-echo("bonjour sahabat");
+echo("bonjour teman");
 
 
 ?>
