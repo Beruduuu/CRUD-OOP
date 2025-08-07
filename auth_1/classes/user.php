@@ -21,6 +21,7 @@ class User extends DB {
 
     public function delete($id) {
         return $this->connect()->query("DELETE FROM auth_1 WHERE id='$id'");
-}
+    }
+
 }
 ?>
